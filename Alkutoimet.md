@@ -9,3 +9,9 @@ Virtuaaliympäristö luodaan Visual Studio Coden Powershell Terminaali-ikkunassa
 `.\Activate`, jolloin virtuaaliympäristö on aktiivinen. Tämän lisäksi kannattaa tarksitaa, mitä Python-tulkkia VS-Code käyttää.
 
 ![Code_T2jM1KXzf5](https://user-images.githubusercontent.com/71585959/227457280-a32751bd-75c1-4f58-a0c9-ef3ed9c85fc9.png)
+
+## PyQt6-kirjastojen asennus
+PyQt6 on työpöytäsovellusten luomiseen tarkoitettu kirjasto, joka hyödyntää Qt Designer -ohjelmalla piirrettyjä käyttöliittymiä.
+
+Varsinainen kirjasto asennetaan komennolla `pip install PyQt6` ja kyökalut `pip install pyqt6-tools`
+Designer.exe polku: Lib\site-packages\qt6_applications\Qt\bin\designer.exe
