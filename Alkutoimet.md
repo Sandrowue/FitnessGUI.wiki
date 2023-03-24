@@ -15,4 +15,4 @@ PyQt6 on työpöytäsovellusten luomiseen tarkoitettu kirjasto, joka hyödyntä�
 
 Varsinainen kirjasto asennetaan komennolla `pip install PyQt6` ja kyökalut `pip install pyqt6-tools`
 
-Designer.exe polku: Lib\site-packages\qt6_applications\Qt\bin\designer.exe
+Designer.exe polku: `Lib\site-packages\qt6_applications\Qt\bin\designer.exe`
