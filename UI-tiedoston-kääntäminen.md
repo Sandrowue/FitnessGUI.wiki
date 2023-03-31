@@ -63,3 +63,16 @@ if __name__ == '__main__':
 ```
 
 ⚠️ Edellisessä esimerkissä luotiin luokkaan kentät (tulevan olion ominaisuudet) kutakin käyttöliittymäelementtiä varten. Tätä ei välttämättä tarvitse tehdä erikseen, vaan sovellus voi käyttää `.ui`-tiedostoon määriteltyjen elementtien nimiä viittaamalla niihin suoraan. Intellisense ei kuitenkaan osaa näyttää näitä elementtien nimiä. Jos niille tehdään vastineet luokan määritykseen, intellisense osaa näyttää nämä kentät. Kentän nimi ei kuitenkaan saa olla sama kuin elementin nimi tyyliin `self.firstNameLineEdit = self.firstNameLineEdit`, koska siitä syntyy kehäviittaus. Jos taas kentän määrittelee tyyliin `self.firstNameLE = self.firstNameLineEdit` koodi toimii halutulla tavalla eli Intellisense tuntee `self.firstNameLE`:n
+
+Qt Designerin avulla voi luoda käyttöliittymän eli ns. lomakkeen (form) peruselementit sekä joukon erikoiselementtejä. Tärkeimmät kontrollit, jotka löytyvät kaikista muistakin käyttöliittymätyökaluista ovat:
+
+    Line Edit - tekstikenttä, johon yleensä syötetään yksirivinen merkkijono (1)
+    Plain Text Edit - tekstikenttä monirivisten merkkijonojen syöttämiseen ilman muotoiluja (2)
+    Text Edit - monirivinen tekstikenttä, jossa on tekstin muotoiluominaisuudet (3)
+    Combo Box - yhdistelmäruutu, valintojen tekeminen avattavasta vaihtoehtojen luettelosta (4)
+    Check Box - valintaruutu, yhden tai useamman valinnan tekemiseen (6)
+    Radio Button - valintapainike toisensa poissulkevien valintojen tekemiseen (5)
+    Push Button - painike toimintojen käynnistämiseen (7)
+
+
+![kuva](https://user-images.githubusercontent.com/71585959/229043452-52dcdeb5-b345-4e0b-8bbd-abe0f9d0924e.png)
