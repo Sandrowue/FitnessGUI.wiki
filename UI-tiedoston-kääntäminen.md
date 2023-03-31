@@ -9,7 +9,7 @@ komennolla `pyuic6 main.ui -o MainWindow.py` luodaan Python-tiedosto ohjelman p�
 
 Monimutkaisemmissa sovelluksissa saatetaan käyttää useita eri tiedoissa määriteltyjä `.ui`-tiedostoja erilaisten ikkunoiden muodostamiseen. Seuraavassa koodikatkelmassa on minimalistinen esimerkki, miten käyttöliittymä ladataan ja sen kontrollit ja indikaattorit määritellään. Kontrollilla (Control) tarkoitetaan käyttöliittymän elementtiä, johon syötetään tietoa tai jonka avulla hallitaan sovelluksen toimintaa. Indikaattori taas on elementti, joka näyttää käyttäjälle tietoja datasta tai sovelluksen tilasta. 
 
-'''python
+```python
 # LABEL FOR THE PURPOSE OF THIS APPLICATION
 # =========================================
 
@@ -59,4 +59,5 @@ class MainWindow(QtWidgets.QMainWindow):
 if __name__ == '__main__':
     app = QtWidgets.QApplication(sys.argv) # Create the application
     mainwindow = MainWindow() # Create the ui
-    app.exec_() # Start the app'''
+    app.exec_() # Start the app
+```
