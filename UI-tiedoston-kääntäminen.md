@@ -66,13 +66,13 @@ if __name__ == '__main__':
 
 Qt Designerin avulla voi luoda käyttöliittymän eli ns. lomakkeen (form) peruselementit sekä joukon erikoiselementtejä. Tärkeimmät kontrollit, jotka löytyvät kaikista muistakin käyttöliittymätyökaluista ovat:
 
-    Line Edit - tekstikenttä, johon yleensä syötetään yksirivinen merkkijono (1)
-    Plain Text Edit - tekstikenttä monirivisten merkkijonojen syöttämiseen ilman muotoiluja (2)
-    Text Edit - monirivinen tekstikenttä, jossa on tekstin muotoiluominaisuudet (3)
-    Combo Box - yhdistelmäruutu, valintojen tekeminen avattavasta vaihtoehtojen luettelosta (4)
-    Check Box - valintaruutu, yhden tai useamman valinnan tekemiseen (6)
-    Radio Button - valintapainike toisensa poissulkevien valintojen tekemiseen (5)
-    Push Button - painike toimintojen käynnistämiseen (7)
+*     Line Edit - tekstikenttä, johon yleensä syötetään yksirivinen merkkijono (1)
+*     Plain Text Edit - tekstikenttä monirivisten merkkijonojen syöttämiseen ilman muotoiluja (2)
+*     Text Edit - monirivinen tekstikenttä, jossa on tekstin muotoiluominaisuudet (3)
+*     Combo Box - yhdistelmäruutu, valintojen tekeminen avattavasta vaihtoehtojen luettelosta (4)
+*     Check Box - valintaruutu, yhden tai useamman valinnan tekemiseen (6)
+*     Radio Button - valintapainike toisensa poissulkevien valintojen tekemiseen (5)
+*     Push Button - painike toimintojen käynnistämiseen (7)
 
 
 ![kuva](https://user-images.githubusercontent.com/71585959/229043452-52dcdeb5-b345-4e0b-8bbd-abe0f9d0924e.png)
