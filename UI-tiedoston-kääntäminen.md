@@ -73,6 +73,6 @@ Qt Designerin avulla voi luoda käyttöliittymän eli ns. lomakkeen (form) perus
 *     Check Box - valintaruutu, yhden tai useamman valinnan tekemiseen (6)
 *     Radio Button - valintapainike toisensa poissulkevien valintojen tekemiseen (5)
 *     Push Button - painike toimintojen käynnistämiseen (7)
-
-
 ![kuva](https://user-images.githubusercontent.com/71585959/229043452-52dcdeb5-b345-4e0b-8bbd-abe0f9d0924e.png)
+
+
